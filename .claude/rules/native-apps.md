@@ -15,6 +15,8 @@ paths:
 | `apps/river-app` | UI and setup state machine, shared by every platform |
 | `apps/desktop` | Desktop shell (binary `river`), including the Freenet installer, which verifies the release's signed checksums |
 
+`apps/ios` is not in the workspace: it is an Xcode project that runs a Freenet node and shows the published web UI in a web view. It shares no code with `river-app`, and `apps.yml` skips it. See `apps/ios/README.md`.
+
 ```bash
 cd apps
 cargo test --locked                  # unit tests

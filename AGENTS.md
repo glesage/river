@@ -3,7 +3,7 @@
 River is a decentralized group chat on Freenet. Rooms are contracts on the network; there is no server.
 
 - `common/` (`river-core`) is compiled into the room contract and chat delegate WASM, except modules behind client-only features (`invitation`, `stored-rooms`, `ecies-client`, ...).
-- `apps/` is **a separate Cargo workspace** with its own lockfile. `cargo make` does not build it.
+- `apps/` is **a separate Cargo workspace** with its own lockfile. `cargo make` does not build it. `apps/ios` is an Xcode project outside that workspace (see its README).
 
 ## Commands
 

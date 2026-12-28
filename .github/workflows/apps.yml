@@ -17,6 +17,8 @@ on:
   pull_request:
     paths:
       - 'apps/**'
+      # Not a Cargo crate, and nothing here builds it.
+      - '!apps/ios/**'
       - 'common/**'
       # The Discover rooms reader the app shares with the web UI.
       - 'discover/**'
@@ -52,6 +54,8 @@ on:
     branches: [main]
     paths:
       - 'apps/**'
+      # Not a Cargo crate, and nothing here builds it.
+      - '!apps/ios/**'
       - 'common/**'
       # The Discover rooms reader the app shares with the web UI.
       - 'discover/**'
