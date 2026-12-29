@@ -1,0 +1,418 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A1052E120000000000000011 /* FreenetMobile.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1052E12000000000000000D /* FreenetMobile.swift */; };
+		A1052E120000000000000012 /* FreenetMobileFFI.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = A1052E12000000000000000E /* FreenetMobileFFI.xcframework */; };
+		A1052E120000000000000013 /* contract-id.txt in Resources */ = {isa = PBXBuildFile; fileRef = A1052E12000000000000000F /* contract-id.txt */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A1052E12000000000000001C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A1052E120000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A1052E120000000000000004;
+			remoteInfo = River;
+		};
+		A1052E12000000000000001E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A1052E120000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A1052E120000000000000004;
+			remoteInfo = River;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A1052E12000000000000000A /* River.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = River.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1052E12000000000000000B /* RiverTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RiverTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1052E12000000000000000C /* RiverUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RiverUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1052E12000000000000000D /* FreenetMobile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FreenetMobile.swift; path = build/bindings/FreenetMobile.swift; sourceTree = "<group>"; };
+		A1052E12000000000000000E /* FreenetMobileFFI.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = FreenetMobileFFI.xcframework; path = build/FreenetMobileFFI.xcframework; sourceTree = "<group>"; };
+		A1052E12000000000000000F /* contract-id.txt */ = {isa = PBXFileReference; lastKnownFileType = text; name = "contract-id.txt"; path = "../../published-contract/contract-id.txt"; sourceTree = "<group>"; };
+		A1052E120000000000000010 /* River-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "River-Info.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A1052E120000000000000007 /* River */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = River;
+			sourceTree = "<group>";
+		};
+		A1052E120000000000000008 /* RiverTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RiverTests;
+			sourceTree = "<group>";
+		};
+		A1052E120000000000000009 /* RiverUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RiverUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A1052E120000000000000015 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1052E120000000000000012 /* FreenetMobileFFI.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1052E120000000000000018 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1052E12000000000000001A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A1052E120000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				A1052E120000000000000007 /* River */,
+				A1052E120000000000000008 /* RiverTests */,
+				A1052E120000000000000009 /* RiverUITests */,
+				A1052E120000000000000010 /* River-Info.plist */,
+				A1052E12000000000000000F /* contract-id.txt */,
+				A1052E12000000000000000D /* FreenetMobile.swift */,
+				A1052E12000000000000000E /* FreenetMobileFFI.xcframework */,
+				A1052E120000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A1052E120000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A1052E12000000000000000A /* River.app */,
+				A1052E12000000000000000B /* RiverTests.xctest */,
+				A1052E12000000000000000C /* RiverUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A1052E120000000000000004 /* River */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1052E120000000000000022 /* Build configuration list for PBXNativeTarget "River" */;
+			buildPhases = (
+				A1052E120000000000000014 /* Sources */,
+				A1052E120000000000000015 /* Frameworks */,
+				A1052E120000000000000016 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A1052E120000000000000007 /* River */,
+			);
+			name = River;
+			productName = River;
+			productReference = A1052E12000000000000000A;
+			productType = "com.apple.product-type.application";
+		};
+		A1052E120000000000000005 /* RiverTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1052E120000000000000025 /* Build configuration list for PBXNativeTarget "RiverTests" */;
+			buildPhases = (
+				A1052E120000000000000017 /* Sources */,
+				A1052E120000000000000018 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A1052E12000000000000001B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A1052E120000000000000008 /* RiverTests */,
+			);
+			name = RiverTests;
+			productName = RiverTests;
+			productReference = A1052E12000000000000000B;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A1052E120000000000000006 /* RiverUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1052E120000000000000028 /* Build configuration list for PBXNativeTarget "RiverUITests" */;
+			buildPhases = (
+				A1052E120000000000000019 /* Sources */,
+				A1052E12000000000000001A /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A1052E12000000000000001D /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A1052E120000000000000009 /* RiverUITests */,
+			);
+			name = RiverUITests;
+			productName = RiverUITests;
+			productReference = A1052E12000000000000000C;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1052E120000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					A1052E120000000000000005 = {
+						TestTargetID = A1052E120000000000000004;
+					};
+					A1052E120000000000000006 = {
+						TestTargetID = A1052E120000000000000004;
+					};
+				};
+			};
+			buildConfigurationList = A1052E12000000000000001F /* Build configuration list for PBXProject "River" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A1052E120000000000000002;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A1052E120000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A1052E120000000000000004 /* River */,
+				A1052E120000000000000005 /* RiverTests */,
+				A1052E120000000000000006 /* RiverUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A1052E120000000000000016 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1052E120000000000000013 /* contract-id.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A1052E120000000000000014 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1052E120000000000000011 /* FreenetMobile.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1052E120000000000000017 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A1052E120000000000000019 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A1052E12000000000000001B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A1052E120000000000000004 /* River */;
+			targetProxy = A1052E12000000000000001C /* PBXContainerItemProxy */;
+		};
+		A1052E12000000000000001D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A1052E120000000000000004 /* River */;
+			targetProxy = A1052E12000000000000001E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A1052E120000000000000020 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				"ARCHS[sdk=iphonesimulator*]" = arm64;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 0.1;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A1052E120000000000000021 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				"ARCHS[sdk=iphonesimulator*]" = arm64;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 0.1;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A1052E120000000000000023 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "River-Info.plist";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.social-networking";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				OTHER_LDFLAGS = "-framework SystemConfiguration -lresolv";
+				PRODUCT_BUNDLE_IDENTIFIER = org.freenet.river;
+			};
+			name = Debug;
+		};
+		A1052E120000000000000024 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "River-Info.plist";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.social-networking";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				OTHER_LDFLAGS = "-framework SystemConfiguration -lresolv";
+				PRODUCT_BUNDLE_IDENTIFIER = org.freenet.river;
+			};
+			name = Release;
+		};
+		A1052E120000000000000026 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = org.freenet.river.tests;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/River.app/River";
+			};
+			name = Debug;
+		};
+		A1052E120000000000000027 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = org.freenet.river.tests;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/River.app/River";
+			};
+			name = Release;
+		};
+		A1052E120000000000000029 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = org.freenet.river.uitests;
+				TEST_TARGET_NAME = River;
+			};
+			name = Debug;
+		};
+		A1052E12000000000000002A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = org.freenet.river.uitests;
+				TEST_TARGET_NAME = River;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A1052E12000000000000001F /* Build configuration list for PBXProject "River" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1052E120000000000000020 /* Debug */,
+				A1052E120000000000000021 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1052E120000000000000022 /* Build configuration list for PBXNativeTarget "River" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1052E120000000000000023 /* Debug */,
+				A1052E120000000000000024 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1052E120000000000000025 /* Build configuration list for PBXNativeTarget "RiverTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1052E120000000000000026 /* Debug */,
+				A1052E120000000000000027 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1052E120000000000000028 /* Build configuration list for PBXNativeTarget "RiverUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1052E120000000000000029 /* Debug */,
+				A1052E12000000000000002A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A1052E120000000000000001 /* Project object */;
+}

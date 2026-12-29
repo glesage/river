@@ -334,7 +334,7 @@ unobservability, not just confidentiality, River alone is not sufficient today.
 | [delegates/chat-delegate](delegates/chat-delegate/) | Private per-user storage on the user's own node: rooms, signing keys, and secret rotation |
 | [ui](ui/) | Web UI, built with [Dioxus](https://dioxuslabs.com) and compiled to WebAssembly |
 | [cli](cli/) | `riverctl`, the command-line client |
-| [apps](apps/) | Native desktop app, in a separate Cargo workspace with its own `Cargo.lock` |
+| [apps](apps/) | Native desktop app, in a separate Cargo workspace with its own `Cargo.lock`, and the [iOS app](apps/ios/README.md), an Xcode project |
 
 Contract state is composed with [freenet-scaffold](https://github.com/freenet/freenet-scaffold),
 signed with elliptic-curve keys, and stored as CBOR (via [ciborium](https://crates.io/crates/ciborium)).
