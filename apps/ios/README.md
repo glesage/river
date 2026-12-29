@@ -8,17 +8,32 @@ An iPhone app that runs a Freenet node (Freenet Core) inside itself and shows Ri
 
 ## Build
 
-Needs a Mac with Apple silicon, Xcode (built and tested with 27.3), and [rustup](https://rustup.rs).
+Needs a Mac with Apple silicon, Xcode (built and tested with 27.3), [rustup](https://rustup.rs), and a freenet-core checkout beside this repository, on a branch that has `crates/mobile` (it is not in `freenet/freenet-core` yet).
+
+Build the node first, and again whenever freenet-core changes. The first build takes about ten minutes. From `apps/ios`:
 
 ```bash
-cd apps/ios
-scripts/build-app.sh                       # simulator, Release
-DEVELOPMENT_TEAM=XXXXXXXXXX scripts/build-app.sh device
+out="$PWD/build"
+cd ../../../freenet-core
+rustup target add aarch64-apple-ios aarch64-apple-ios-sim
+export IPHONEOS_DEPLOYMENT_TARGET=16.0
+cargo build --locked --release -p freenet-mobile --lib --target aarch64-apple-ios --target aarch64-apple-ios-sim
+
+# The Swift bindings are read out of a library built for this Mac.
+cargo build --locked --release -p freenet-mobile --lib
+rm -rf "$out/bindings" "$out/headers" "$out/FreenetMobileFFI.xcframework"
+mkdir -p "$out/headers"
+cargo run --locked --release -p freenet-mobile --features bindgen-cli --bin uniffi-bindgen -- \
+  generate --library target/release/libfreenet_mobile.dylib --language swift --out-dir "$out/bindings"
+mv "$out/bindings/FreenetMobileFFI.h" "$out/headers/"
+mv "$out/bindings/FreenetMobileFFI.modulemap" "$out/headers/module.modulemap"
+xcodebuild -create-xcframework \
+  -library target/aarch64-apple-ios/release/libfreenet_mobile.a -headers "$out/headers" \
+  -library target/aarch64-apple-ios-sim/release/libfreenet_mobile.a -headers "$out/headers" \
+  -output "$out/FreenetMobileFFI.xcframework"
 ```
 
-The first build also builds the node (`scripts/build-core.sh`), which takes about ten minutes. After that you can work in `River.xcodeproj`. To use a freenet-core checkout of your own, run `FREENET_CORE_DIR=/path/to/freenet-core scripts/build-core.sh`.
-
-The node comes from `crates/mobile`, which is not in `freenet/freenet-core` yet, so `build-core.sh` pins a commit of a fork.
+Then open `River.xcodeproj`, choose a simulator or an iPhone, and press Run. An iPhone needs your team under Signing & Capabilities.
 
 ## Test
 
